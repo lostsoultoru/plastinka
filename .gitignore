@@ -1,0 +1,7 @@
+build/
+build-test/
+__pycache__/
+*.mp3
+*.bin
+*.img
+*.log
